@@ -1,4 +1,4 @@
-[Go to bottom](#-test-on-anchor)
+[Go to bottom](#test-on-anchor)
 # Text-Analysis-of-Questions-on-Stack-Exchange-with-NLP
 report link:
 https://gyt20001208.wixsite.com/yiting-gan/post/template-the-ultimate-guide-to-writing-the-ultimate-guide
